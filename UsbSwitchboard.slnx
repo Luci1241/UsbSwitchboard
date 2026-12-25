@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/UsbSwitchboard.App/UsbSwitchboard.App.csproj" />
+    <Project Path="src/UsbSwitchboard.Core/UsbSwitchboard.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/UsbSwitchboard.Tests/UsbSwitchboard.Tests.csproj" />
+  </Folder>
+</Solution>
