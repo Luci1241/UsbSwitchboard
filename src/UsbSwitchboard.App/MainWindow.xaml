@@ -3,6 +3,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:vm="clr-namespace:UsbSwitchboard.App.ViewModels"
         Title="USB Switchboard" Width="900" Height="640" MinWidth="680" MinHeight="420"
+        Icon="pack://application:,,,/Assets/app.ico"
         Background="{StaticResource BgPrimary}" Foreground="{StaticResource TextPrimary}" FontFamily="Segoe UI">
     <Window.Resources>
         <Style x:Key="DeviceCard" TargetType="Border">
